@@ -1,0 +1,23 @@
+
+.html{
+    font-family:Verdana;
+    font-weight:bolder;
+    margin:0px;
+}
+.begi{
+    color:grey;
+    margin:0px;
+    font-size:smaller
+    font-family:Verdana;
+}
+.course{
+    font-family:Verdana;
+    font-size:10 vspx;
+}
+.get{
+    background-color:green;
+    border-style: none;
+    color:white;
+    padding:5px 7px;
+    border-radius:3px;
+}

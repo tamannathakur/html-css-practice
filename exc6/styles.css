@@ -1,0 +1,18 @@
+
+        .a{
+            font-family:Montserrat;
+            font-weight:bold;
+            font-size:40px;
+            text-align:center;
+            margin:7px;
+
+        }
+        .b{
+            text-decoration:underline;
+        }
+        .c{
+            text-align:center;
+            margin:0px;
+            font-family:Montserrat;
+            font-weight:regular;
+        }

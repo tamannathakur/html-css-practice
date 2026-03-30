@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300&family=Montserrat&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="challenge1css.css">
+    <style>
+       .outer{
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        width:1100px;;
+        margin:60px 80px 50px 80px;
+        height:545px;
+        box-shadow:5px 5px 20px 5px rgba(0,0,0,0.1);
+       }
+       .main{
+        border-radius:15px;
+        width:500px;
+        height:300px;
+        display:flex;
+        flex-direction:row;
+        box-shadow:5px 5px 10px 5px rgba(0,0,0,0.1);
+       }
+       .inner{
+        background-color:hsla(256, 72%, 46%, 1);
+        width:250px;
+        height:100%;
+        border-radius: 15px;;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        justify-content: space-evenly;
+       }
+       .summary{
+        margin-left:10px;
+        margin-bottom:30px;
+        display:flex;
+        flex-direction:column;
+        justify-content:space-around;
+       }
+       .text{
+        font-family:Montserrat ;
+        font-weight: bold;
+        margin-top:10px;
+       }
+       .reaction{
+        background-color:hsla(0, 100%, 67%,0.1);
+        width:220px;
+        border-radius:5px;
+        display:flex;
+        flex-direction:row;
+        align-items:center;
+        height:30px;
+        justify-content:space-between;
+       }
+       .memory{
+        background-color:hsl(39, 100%, 56%,0.1);
+        width:220px;
+        border-radius:5px;
+        display:flex;
+        flex-direction:row;
+        align-items:center;
+        height:30px;
+       }
+       
+       .verbal{
+        background-color:hsl(166, 100%, 37%,0.1);
+        width:220px;
+        height:30px;
+        border-radius:5px;
+        display:flex;
+        flex-direction:row;
+        align-items:center;
+       }
+       .visual{
+        background-color:hsl(234, 85%, 45%,0.1);
+        width:220px;
+        height:30px;
+        border-radius:5px;
+        display:flex;
+        flex-direction:row;
+        align-items:center;
+       }
+       .continue{
+        background-color: rgba(0, 0, 0, 0.811);
+        width:220px;
+        height:40px;
+        display:flex;
+        flex-direction:row;
+        border-radius:20px;
+        justify-content:center;
+        align-items:center;
+       }
+       .conttext{
+        color:white;
+        font-family:Montserrat ;
+        
+       }
+       .circle{
+        width:100px;
+        height:100px;
+        background-color: blue;
+        border-radius:50px;
+        display:flex;
+        flex-direction: column;
+        align-items:center;
+        justify-content:center;
+
+       }
+       .text76{
+        color:white;
+        font-size: 45px;
+        font-weight:bold;
+       }
+       .text100{
+        color:grey;
+        font-size:15px;
+       }
+       .great{
+        font-weight: bold;
+        color:white;
+        margin-left:20px;
+        font-size:22px;
+       }
+       .you{
+        color:grey;
+        text-align: center;
+        width:220px;
+        font-size:medium;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+       }
+       .reacttext{
+        display:flex;
+        flex-direction:row;
+        justify-content:space-between;
+       }
+    </style>
+</head>
+<body >
+    <div class="outer">
+    <div class="main">
+        <div class="inner">
+            Your Result
+            <div class="circle">
+                <span class="text76">76</span>
+                <span class="text100">of 100</span> 
+            </div>
+            <span class="great">Great</span>
+            <span class="you">You scored higher than 65% of the people who have taken these tests.</span>
+
+            
+        </div>
+        <div class="summary">
+            <span class="text">Summary</span>
+            <div class="reaction">
+                <img src="images/icon-reaction.svg">
+                <div class="reacttext">
+                    <div class="rea">Reaction</div>
+                    <div>80/100</div></div>
+            </div>
+            <div class="memory">
+                <img src="images/icon-memory.svg">
+                Memory
+                92/100
+            </div>
+            <div class="verbal">
+                <img src="images/icon-verbal.svg">
+                Verbal
+                61/100
+            </div>
+            <div class="visual">
+                <img src="images/icon-visual.svg">
+                Visual
+                72/100            </div>
+            <div class="continue">
+                <span class="conttext">Continue</span>
+                
+            </div>
+        </div>
+
+    </div>
+</div>
+</body>
+</html>

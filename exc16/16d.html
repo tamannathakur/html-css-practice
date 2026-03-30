@@ -1,0 +1,85 @@
+<html>
+    <head>
+        <style>
+            .vid{
+                width:300px;
+                height:200px;
+               
+            }
+            .channel{
+                width:40px;
+                height: 40px;
+                border-radius:20px;
+                margin-right:5px;
+            
+            }
+            .title{
+                display:flex;
+                flex-direction:row;
+                margin-top:3px;
+            }
+            .main{
+                display:inline-block;
+                position:relative;
+            }
+            .time{
+                position:absolute;
+                bottom:10px;
+                right:10px;
+                background-color:white;
+            }
+            .channel:hover{
+                cursor:pointer;
+            }
+            .channel:hover .tooltip{
+                opacity:1;
+            }
+            .tooltip{
+                display:flex;
+                flex-direction:row;
+                box-shadow:2px 2px 5px rgba(0,0,0,0.5);
+                width:230px;
+                position:absolute;
+                top:50px;
+                left:10px;
+                pointer-events:none;
+                opacity:0; 
+            }
+            .channel1{
+                width:40px;
+                height: 40px;
+                border-radius:20px;
+                margin-right:5px;
+            }
+            .channel2{
+            width:40px;
+            height: 40px;
+            border-radius:20px;
+            margin-right:5px;
+            }
+        </style>
+    </head>
+    <body style="height:3000px;">
+        <div class="main">
+        <img src="../exc7/beach.jpg" class="vid">
+        <div class="time">14:20</div>
+    </div>
+        <div class="title">
+            <div style="position:relative;">
+            <div class="channel">
+            <img src="../exc7/beach.jpg" class="channel2">
+            <div class="tooltip">
+                <img src="../exc7/beach.jpg" class="channel1">
+                <div style="display:flex;
+                flex-direction:column;">
+                <div>hello there</div>
+            <div>1 subscriber</div>
+            </div>
+        </div>
+            </div></div>
+            <div style="width:230px;">Talking Tech and AI with Google CEO Sundar Pichai!</div>
+        </div>
+    
+    </div>
+    </body>
+</html>
